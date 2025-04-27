@@ -1,0 +1,6 @@
+## Interface: 30300
+## Title: LibStub version limit
+## Notes: A modified version of LibStub which limits the maximum library versions allowed to register
+
+versions.lua
+LibStub.lua
