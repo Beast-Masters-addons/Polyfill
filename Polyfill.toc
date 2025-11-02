@@ -1,0 +1,79 @@
+## Interface: 30300
+## Title: Polyfill
+## Notes: Polyfills for running modern AddOns on WoW 3.3.5
+
+# Custom LibStub to limit loadable version
+LibStubVersionLimit\versions.lua
+LibStubVersionLimit\LibStub.lua
+
+# Ace 3
+libs\Ace3\CallbackHandler-1.0\CallbackHandler-1.0.xml
+libs\Ace3\AceAddon-3.0\AceAddon-3.0.xml
+libs\Ace3\AceEvent-3.0\AceEvent-3.0.xml
+libs\Ace3\AceTimer-3.0\AceTimer-3.0.xml
+libs\Ace3\AceBucket-3.0\AceBucket-3.0.xml
+libs\Ace3\AceHook-3.0\AceHook-3.0.xml
+libs\Ace3\AceDB-3.0\AceDB-3.0.xml
+libs\Ace3\AceDBOptions-3.0\AceDBOptions-3.0.xml
+libs\Ace3\AceLocale-3.0\AceLocale-3.0.xml
+libs\Ace3\AceConsole-3.0\AceConsole-3.0.xml
+libs\Ace3\AceGUI-3.0\AceGUI-3.0.xml
+libs\Ace3\AceConfig-3.0\AceConfig-3.0.xml
+libs\Ace3\AceComm-3.0\AceComm-3.0.xml
+libs\Ace3\AceTab-3.0\AceTab-3.0.xml
+libs\Ace3\AceSerializer-3.0\AceSerializer-3.0.xml
+# libs\Ace3\Ace3.lua
+
+
+# Table data
+tables\GlobalColor.lua
+
+# Global functions
+addon\achievement.lua
+addon\constants.lua
+addon\PlayerInteractionType.lua
+addon\functions.lua
+addon\secure.lua
+
+# C_ classes polyfills
+addon\C_AddOns.lua
+addon\C_ChatInfo.lua
+addon\C_Container.lua
+addon\C_EquipmentSet.lua
+addon\C_Item.lua
+addon\C_Map.lua
+addon\C_PvP.lua
+addon\C_Spell.lua
+addon\C_SpellBook.lua
+addon\C_Timer.lua
+addon\C_UIColor.lua
+addon\C_UnitAuras.lua
+addon\Settings.lua
+
+# Wrath 3.4.3 UI source with some modifications
+wow-ui-source\Interface\SharedXML\Dump.lua
+blizzard\SharedXML\MathUtil.lua
+blizzard\SharedXML\FrameUtil.lua
+wow-ui-source\Interface\SharedXML\MixinUtil.lua
+blizzard\SharedXML\Mixin.lua
+wow-ui-source\Interface\SharedXML\Vector2D.lua
+wow-ui-source\Interface\SharedXML\Color.lua
+wow-ui-source\Interface_Wrath\SharedXML\SoundKitConstants.lua
+blizzard\SharedXML\Pools.lua
+blizzard\SharedXML\TableUtil.lua
+blizzard\SharedXML\EnumUtil.lua
+blizzard\SharedXML\CallbackRegistry.lua
+wow-ui-source\Interface\SharedXML\GlobalCallbackRegistry.lua
+blizzard\SharedXML\Frame\EventButton.lua
+wow-ui-source\Interface\FrameXML\PlayerInteractionFrameManager.lua
+wow-ui-source\Interface\AddOns\Blizzard_MapCanvas\MapCanvas_DataProviderBase.lua
+wow-ui-source\Interface\AddOns\Blizzard_MapCanvas\MapCanvas_PinFrameLevelsManager.lua
+wow-ui-source\Interface\AddOns\Blizzard_MapCanvas\Blizzard_MapCanvas.xml
+wow-ui-source\Interface\SharedXML\TextureUtil.lua
+
+# Color globals
+addon\color_obj.lua
+
+# Polyfills for third party addons
+3rdParty\AceGUI.lua
+3rdParty\ACP.lua

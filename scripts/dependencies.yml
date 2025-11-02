@@ -1,0 +1,44 @@
+need_polyfill:
+- idTip
+- FistfulOfTurkey
+- Broker_Bags
+- Dominos
+- Broker_WhereAmI
+- GFW_FeedOMatic
+- Broker_CPU
+- ProfessionMailer
+- LibInventory
+- ItemInventory
+- Broker_XPBar
+- TomTom
+- Baganator
+- Syndicator
+- ACP
+
+need_ace:
+- BM-utils
+- TomTomTargetArrow
+- Broker_WhereAmI
+
+remove_libs:
+- AceAddon
+- AceDB
+- AceDBOptions
+- AceEvent
+- AceConsole
+- AceHook
+- AceLocale
+- AceGUI
+- AceConfig
+
+ignore_toc:
+- Ace3.toc
+
+alternate_source:
+  LibTouristClassic:
+    url: https://repos.wowace.com/wow/libtourist-classic
+    tag: WoW-3.4.3-release1
+
+  HereBeDragons:
+    url: https://github.com/Nevcairiel/HereBeDragons
+    tag: 2.14.5-release

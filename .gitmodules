@@ -1,0 +1,6 @@
+[submodule "wow-ui-source"]
+	path = wow-ui-source
+	url = https://github.com/Gethe/wow-ui-source
+[submodule "tables/build_utils"]
+	path = tables/build_utils
+	url = https://github.com/Beast-Masters-addons/build_utils

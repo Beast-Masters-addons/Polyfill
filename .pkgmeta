@@ -1,0 +1,11 @@
+externals:
+  libs/Ace3:
+    url: https://repos.wowace.com/wow/ace3/trunk
+    tag: Release-r960
+
+ignore:
+  - tables/build_utils
+  - scripts
+  - "*.py"
+  - "*.sh"
+  - "*.php"

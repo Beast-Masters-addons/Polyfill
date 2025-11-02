@@ -1,0 +1,12 @@
+FROM ghcr.io/beast-masters-addons/packager AS builder
+
+RUN git clone --branch classic https://github.com/Gethe/wow-ui-source /addon/wow-ui-source
+WORKDIR /addon/wow-ui-source
+RUN git checkout 3.4.3
+
+COPY blizzard /addon/wow-ui-source/Interface
+
+RUN git diff --output=/wow-ui-source.patch
+
+FROM scratch
+COPY --from=builder /wow-ui-source.patch /wow-ui-source.patch
