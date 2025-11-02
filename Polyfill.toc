@@ -34,6 +34,7 @@ addon\constants.lua
 addon\PlayerInteractionType.lua
 addon\functions.lua
 addon\secure.lua
+addon\unit.lua
 
 # C_ classes polyfills
 addon\C_AddOns.lua
